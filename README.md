@@ -44,26 +44,6 @@ I enjoy building projects, improving my skills, and sharing my progress with the
 
 ---
 
-<div align="center"> 
-  <table> 
-    <tr> 
-      <td> 
-        <img src="https://github-readme-stats.vercel.app/api?username=OussamaCheraita&show_icons=true&theme=tokyonight" />
-      </td> 
-      <td> 
-        <img src="https://streak-stats.demolab.com/?user=OussamaCheraita&theme=tokyonight" />
-      </td> 
-    </tr> 
-  </table>
-
-  <br>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OussamaCheraita&layout=compact&theme=tokyonight" />
-</div>
-
----
-
-
 
 ### 📬 Contact Information <img src="https://media.giphy.com/media/jqNPzdTTxQfOgOqpO4/giphy.gif" width="30">
 <div align="center">
