@@ -7,9 +7,10 @@
 <hr>
 
 ### 👋 Hello! I'm **Oussama Cheraita** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-I am a **Master 2 graduate in Networks and Computer Security** from **Badji Mokhtar University - Annaba** 🚀.  
-I am passionate about programming, problem-solving, networking, and cybersecurity 💻.  
-I love building projects, enhancing my skills, and sharing my progress with the community.
+I am a Master’s degree graduate in Networks and Computer Security from Badji Mokhtar University – Annaba 🚀.
+I am passionate about programming, problem-solving, networking, and cybersecurity 💻.
+I enjoy building projects, improving my skills, and sharing my progress with the community.
+
 
 ---
 
