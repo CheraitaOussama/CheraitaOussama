@@ -33,7 +33,6 @@ I enjoy building projects, improving my skills, and sharing my progress with the
 
 ### 🎯 Currently Working On <img src="https://media.giphy.com/media/xT8qBepJQzUjXpeWU8/giphy.gif" width="30">
 - Mastering **C++**, **OOP**, and **Python** 💡  
-- Networking & Cybersecurity projects 🔒  
 - Algorithms and Problem Solving  
 - Enhancing my professional profile on **GitHub** and **LinkedIn**
 
@@ -71,12 +70,9 @@ I enjoy building projects, improving my skills, and sharing my progress with the
   <a href="https://www.linkedin.com/in/oussama-cheraita">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:oussama.cheraita@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://wa.me/xxxxxxxxxxx">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
+<a href="mailto:oussamacheraita21@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </div>
 
 ---
