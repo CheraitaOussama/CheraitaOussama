@@ -32,7 +32,7 @@ I enjoy building projects, improving my skills, and sharing my progress with the
 ---
 
 ### 🎯 Currently Working On <img src="https://media.giphy.com/media/xT8qBepJQzUjXpeWU8/giphy.gif" width="30">
-- Mastering **C++**, **OOP**, and **Python** 💡  
+- Mastering **C++**  
 - Algorithms and Problem Solving  
 - Enhancing my professional profile on **GitHub** and **LinkedIn**
 
